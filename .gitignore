@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+env/
+.venv/
+venv/
+
+# IDE / local settings
+.vs/
+.vscode/
+*.user
+
+# Datasets, experiment outputs, and model artifacts
+data/
+artifacts/
+runs/
+Ultralytics/
+few_shot_classification-main/
+
+# Model weights and exported inference files
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Media files used for local demos
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.webm
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

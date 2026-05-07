@@ -1,0 +1,73 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>a5f333c1-3f5f-4bdc-bc24-76c309c5a884</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>app\main.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>VKR</Name>
+    <RootNamespace>VKR</RootNamespace>
+    <InterpreterId>MSBuild|env|$(MSBuildProjectFullPath)</InterpreterId>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="app\__init__.py" />
+    <Compile Include="app\app_config.py" />
+    <Compile Include="app\main.py" />
+    <Compile Include="app\main_window.py" />
+    <Compile Include="app\metadata.py" />
+    <Compile Include="app\pipeline.py" />
+    <Compile Include="app\video_controller.py" />
+    <Compile Include="config.py" />
+    <Compile Include="dataset.py" />
+    <Compile Include="detection\__init__.py" />
+    <Compile Include="detection\detection_config.py" />
+    <Compile Include="detection\detection_utils.py" />
+    <Compile Include="detection\evaluate_detection.py" />
+    <Compile Include="detection\finalize_frcnn.py" />
+    <Compile Include="detection\frcnn_dataset.py" />
+    <Compile Include="detection\prepare_dataset.py" />
+    <Compile Include="detection\rebuild_detection_comparison.py" />
+    <Compile Include="detection\run_detection_experiments.py" />
+    <Compile Include="detection\train_frcnn.py" />
+    <Compile Include="detection\train_yolo.py" />
+    <Compile Include="evaluate.py" />
+    <Compile Include="experiments.py" />
+    <Compile Include="infer.py" />
+    <Compile Include="metrics.py" />
+    <Compile Include="model.py" />
+    <Compile Include="run_final_experiments.py" />
+    <Compile Include="train.py" />
+    <Compile Include="training.py" />
+    <Compile Include="utils.py" />
+    <Compile Include="VKR.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="README.md" />
+    <Content Include="requirements.txt" />
+    <Content Include="app\metadata\voice_actors.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Interpreter Include="env\">
+      <Id>env</Id>
+      <Version>3.9</Version>
+      <Description>env</Description>
+      <InterpreterPath>Scripts\python.exe</InterpreterPath>
+      <WindowsInterpreterPath>Scripts\pythonw.exe</WindowsInterpreterPath>
+      <PathEnvironmentVariable>PYTHONPATH</PathEnvironmentVariable>
+      <Architecture>X64</Architecture>
+    </Interpreter>
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>

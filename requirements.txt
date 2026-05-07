@@ -1,0 +1,11 @@
+torch
+torchvision
+ultralytics
+datasets
+PyYAML
+PySide6
+Pillow
+numpy
+scikit-learn
+matplotlib
+tqdm
